@@ -1,0 +1,4 @@
+D:\Desktop\splashkit\obj\Debug\net8.0\splashkit.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\splashkit\obj\Debug\net8.0\splashkit.AssemblyInfoInputs.cache
+D:\Desktop\splashkit\obj\Debug\net8.0\splashkit.AssemblyInfo.cs
+D:\Desktop\splashkit\obj\Debug\net8.0\splashkit.csproj.CoreCompileInputs.cache
