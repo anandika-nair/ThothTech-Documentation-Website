@@ -1,27 +1,11 @@
-﻿# Build folders
-bin/
+﻿bin/
 obj/
-csharp_top_level/bin/
-csharp_top_level/obj/
-csharp_oop/bin/
-csharp_oop/obj/
-
-# .NET generated files
-*.nuget.*
 *.dll
 *.exe
 *.pdb
 *.cache
 *.csproj
-project.assets.json
-project.nuget.cache
-
-# Python cache
 __pycache__/
 *.pyc
-
-# Editor/OS
 .vs/
 .vscode/
-.DS_Store
-Thumbs.db
