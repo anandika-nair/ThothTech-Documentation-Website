@@ -1,0 +1,17 @@
+D:\Desktop\splashkit\csharp_top_level\bin\Debug\net8.0\csharp_top_level.exe
+D:\Desktop\splashkit\csharp_top_level\bin\Debug\net8.0\csharp_top_level.deps.json
+D:\Desktop\splashkit\csharp_top_level\bin\Debug\net8.0\csharp_top_level.runtimeconfig.json
+D:\Desktop\splashkit\csharp_top_level\bin\Debug\net8.0\csharp_top_level.dll
+D:\Desktop\splashkit\csharp_top_level\bin\Debug\net8.0\csharp_top_level.pdb
+D:\Desktop\splashkit\csharp_top_level\bin\Debug\net8.0\SplashKitSDK.dll
+D:\Desktop\splashkit\csharp_top_level\obj\Debug\net8.0\csharp_top_level.csproj.AssemblyReference.cache
+D:\Desktop\splashkit\csharp_top_level\obj\Debug\net8.0\csharp_top_level.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\splashkit\csharp_top_level\obj\Debug\net8.0\csharp_top_level.AssemblyInfoInputs.cache
+D:\Desktop\splashkit\csharp_top_level\obj\Debug\net8.0\csharp_top_level.AssemblyInfo.cs
+D:\Desktop\splashkit\csharp_top_level\obj\Debug\net8.0\csharp_top_level.csproj.CoreCompileInputs.cache
+D:\Desktop\splashkit\csharp_top_level\obj\Debug\net8.0\csharp_t.69BA3E26.Up2Date
+D:\Desktop\splashkit\csharp_top_level\obj\Debug\net8.0\csharp_top_level.dll
+D:\Desktop\splashkit\csharp_top_level\obj\Debug\net8.0\refint\csharp_top_level.dll
+D:\Desktop\splashkit\csharp_top_level\obj\Debug\net8.0\csharp_top_level.pdb
+D:\Desktop\splashkit\csharp_top_level\obj\Debug\net8.0\csharp_top_level.genruntimeconfig.cache
+D:\Desktop\splashkit\csharp_top_level\obj\Debug\net8.0\ref\csharp_top_level.dll
